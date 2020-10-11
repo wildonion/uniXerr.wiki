@@ -8,7 +8,7 @@ Besides, I also used the **PCA** algorithm to reduce the size of course features
 # Position Classification Process
 Classify students into **four** class using a pre-trained classifier on both latent space and raw clustering of last part.
 
-Here I trained a **Neural Network** classifier on clustered students in the last part to assigns the final position on each student based on their merits and efforts in their marks.
+Here I trained a **Neural Network** classifier on clustered students in the last part to assigns the final position on each student based mentioned features.
 
 I also trained the classifier on:
 * extracted latent space of **VAE**
