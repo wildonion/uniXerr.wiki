@@ -1,7 +1,7 @@
 # Position Clustering Process
 Cluster students into **four** categories based on their course, moral and behavioral characteristics features and assigns a label between **A** to **F** on them.
 
-Here I used a **Variational Autoencoder** to extract the latent space of course features into two dimensions in order to cluster them using **K-Means** Clustering algorithm.
+Here I used a **Variational Autoencoder** to extract the latent space of features into two dimensions in order to cluster them using **K-Means** Clustering algorithm.
 
 I also used the **PCA** algorithm to reduce the size of course features into two dimensions for clustering.
 
