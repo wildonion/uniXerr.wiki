@@ -3,7 +3,7 @@ Cluster students into **four** categories based on their course, moral and behav
 
 Here I used a **Variational Autoencoder** to extract the latent space of features into two dimensions in order to cluster them using **K-Means** Clustering algorithm.
 
-I also used the **PCA** algorithm to reduce the size of course features into two dimensions for clustering.
+Beside, I also used the **PCA** algorithm to reduce the size of course features into two dimensions for clustering.
 
 # Position Classification Process
 Classify students into 4 class using a pre-trained classifier on both latent space and raw clustering of last part.
