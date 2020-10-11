@@ -11,7 +11,7 @@ Classify students into **four** class using a pre-trained classifier on both lat
 Here I trained a **Neural Network** classifier on clustered students in the last part to assigns the final position on each student based mentioned features.
 
 I also trained the classifier on:
-* extracted latent space of **VAE**
-* reduced dimensions of student features using **PCA**
+* clustered the extracted latent space of **VAE**
+* clustered the reduced dimensions of student features using **PCA**
 
 So far the results of the classification on the second training seemed to be more acceptable.
