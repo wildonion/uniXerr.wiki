@@ -6,9 +6,9 @@ Here I used a **Variational Autoencoder** to extract the latent space of feature
 Besides, I also used the **PCA** algorithm to reduce the size of course features into two dimensions for clustering(I call this part raw clustering).
 
 # Position Classification Process
-Classify students into **four** class using a pre-trained classifier on both latent space and raw clustering of last part.
+Classify students into **four** classes using a pre-trained classifier on both latent space and raw clustering of last part.
 
-Here I trained a **Neural Network** classifier on clustered students in the last part to assigns the final position on each student based mentioned features.
+Here I trained a **Neural Network** classifier on clustered students in the last part to assigns the final position on each student based on mentioned features.
 
 I also trained the classifier on:
 * clustered the extracted latent space of **VAE**
